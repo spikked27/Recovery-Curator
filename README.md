@@ -1,5 +1,9 @@
 # Recovery Curator for Unraid
 
+<img src="assets/recovery-curator-icon.png" alt="Recovery Curator logo" width="96">
+
+[Install on Unraid](#install-on-unraid) · [Safe operating sequence](#safe-operating-sequence) · [Important limitations](#important-limitations)
+
 Recovery Curator turns a mixed file-recovery dump into a reviewable catalog and, after approval, a sanitized mirror with the same folder tree. It is deliberately conservative: the first scan mounts recovered files read-only, and no result is permanently deleted.
 
 ## What this version does
